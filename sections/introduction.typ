@@ -14,5 +14,7 @@ Write the motivation and background here. Cite sources inline @example2024.
 // Figure example. Reference it in text with @fig_example.
 #figure(
   rect(width: 70%, height: 4cm, stroke: 0.5pt)[#align(center + horizon)[Replace with `image("../figures/your-figure.pdf", width: 80%)`]],
+  kind: image,
+  supplement: [Figure],
   caption: [Caption describing the figure.],
 ) <fig_example>

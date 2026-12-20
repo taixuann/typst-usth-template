@@ -15,6 +15,16 @@
 - Per-appendix figure numbering (A.1, B.1, ...)
 - IEEE-style bibliography from a BibTeX file
 
+## Preview
+
+| Cover | Certification | Table of contents |
+|:-:|:-:|:-:|
+| <img src="preview/cover.png" width="250"> | <img src="preview/certification.png" width="250"> | <img src="preview/contents.png" width="250"> |
+
+| Chapter with figure | Results with table | References |
+|:-:|:-:|:-:|
+| <img src="preview/chapter.png" width="250"> | <img src="preview/results.png" width="250"> | <img src="preview/references.png" width="250"> |
+
 ## Getting started
 
 > [!NOTE]
@@ -52,6 +62,7 @@ To add an appendix, copy the block in `sections/appendix.typ`, then change `lett
 ├── main.typ                 # Page setup, styles, cover, front matter
 ├── references.bib           # Bibliography
 ├── figures/                 # Images (USTH logo included)
+├── preview/                 # Page screenshots used in this README
 └── sections/
     ├── introduction.typ
     ├── objectives.typ
