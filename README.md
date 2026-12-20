@@ -40,6 +40,13 @@ Use AI for what it does well, so you have more time for the thinking only you ca
 
 Whatever you use, review it, verify it against your data and sources, and take full responsibility for it. If your department asks you to declare AI use, do it in the Acknowledgement.
 
+### Companion tools by the same author
+
+These tools are built around that idea: AI helps you plan, check and question your work, and you write every paragraph.
+
+- [**rstack**](https://github.com/taixuann/rstack) is a set of research playbooks and principles for AI coding agents. It covers experimental design, analysis, writing and presentation. Every number is checked against a file, and a `critic` agent challenges your claims.
+- [**t3-rstack**](https://github.com/taixuann/t3-rstack) is the same toolkit adapted for T3 Code, with model routing per role and multi-thread project coordination.
+
 ## Getting started
 
 > [!NOTE]
