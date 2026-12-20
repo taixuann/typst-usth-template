@@ -1,0 +1,66 @@
+<div align="center">
+  <img src="figures/intro_img_usth-logo.png" alt="USTH logo" width="160">
+
+  # USTH Thesis Template for Typst
+
+  A [Typst](https://typst.app) template for internship reports and theses at the University of Science and Technology of Hanoi (USTH), following the AMSN department layout.
+</div>
+
+## Features
+
+- Cover page, supervisor certification, table of contents, and lists of abbreviations, tables and figures
+- Roman page numbers for front matter, Arabic for the body
+- Single `cfg` block for title, author, supervisor, dates and keywords
+- Heading, figure and three-line (APA) table styles preconfigured
+- Per-appendix figure numbering (A.1, B.1, ...)
+- IEEE-style bibliography from a BibTeX file
+
+## Getting started
+
+> [!NOTE]
+> The template uses the **Times New Roman** font. Install it, or the build falls back to another font.
+
+1. [Install Typst](https://github.com/typst/typst#installation), or use the [web app](https://typst.app).
+2. Clone or download this repository.
+3. Edit the `cfg` block at the top of `main.typ`.
+4. Compile:
+
+   ```sh
+   typst compile main.typ      # builds main.pdf
+   typst watch main.typ        # rebuilds on save
+   ```
+
+## Usage
+
+| What | Where |
+|------|-------|
+| Title, author, supervisor, dates, keywords | `cfg` block at the top of `main.typ` |
+| Acknowledgement, abbreviations, abstract | `main.typ` |
+| Chapters I to V | `sections/introduction.typ`, `objectives.typ`, `methodology.typ`, `results.typ`, `conclusion.typ` |
+| Appendices | `sections/appendix.typ` |
+| Images | `figures/` |
+| References | `references.bib` |
+
+Cite a reference with `@key`, and refer to a figure or table through its label, for example `@fig_example`. The chapter files contain a working figure, table and citation to copy from.
+
+To add an appendix, copy the block in `sections/appendix.typ`, then change `letter` and the heading.
+
+## Project structure
+
+```
+.
+├── main.typ                 # Page setup, styles, cover, front matter
+├── references.bib           # Bibliography
+├── figures/                 # Images (USTH logo included)
+└── sections/
+    ├── introduction.typ
+    ├── objectives.typ
+    ├── methodology.typ
+    ├── results.typ
+    ├── conclusion.typ
+    ├── references.typ       # Bibliography (IEEE style)
+    └── appendix.typ
+```
+
+> [!TIP]
+> Chapter order lives in the `#include` lines at the bottom of `main.typ`. Remove or reorder them to match your department's requirements.

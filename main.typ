@@ -1,3 +1,20 @@
+// ==========================================
+// THESIS DETAILS: edit these, then fill in the front matter below
+// ==========================================
+#let cfg = (
+  department: "DEPARTMENT OF ADVANCED MATERIALS SCIENCE AND NANOTECHNOLOGY",
+  subtitle: "Research and Development",
+  doc-type: "INTERNSHIP REPORT",
+  author: "YOUR NAME",
+  title: "Your Thesis Title",
+  supervisor: [Dr. SUPERVISOR NAME \ Department, USTH],
+  supervisor-name: "Dr. SUPERVISOR NAME",
+  jury: "Internship Jury 2025-2026",
+  date: "Month Year",
+  cert-date: "Day Month Year",
+  keywords: "Keyword one, keyword two, keyword three",
+)
+
 // Setup document wide styles according to the AMSN guidelines
 #set page(
   paper: "a4",
@@ -88,37 +105,37 @@
 #v(0.05cm)
 #align(center, text(13pt, weight: "bold")[UNIVERSITY OF SCIENCE AND TECHNOLOGY OF HANOI])
 #v(0.1cm)
-#align(center, text(10.5pt, weight: "bold")[DEPARTMENT OF ADVANCED MATERIALS SCIENCE AND NANOTECHNOLOGY])
+#align(center, text(10.5pt, weight: "bold")[#cfg.department])
 
 #v(0.2cm)
 #align(center, image("figures/intro_img_usth-logo.png", width: 8cm))
 
 #v(0.5cm)
-#align(center, text(15pt)[Research and Development])
+#align(center, text(15pt)[#cfg.subtitle])
 #v(0.2cm)
-#align(center, text(26pt, weight: "bold")[INTERNSHIP REPORT])
+#align(center, text(26pt, weight: "bold")[#cfg.doc-type])
 
 #v(0.2cm)
 #align(center, text(13pt)[By])
 #v(0.2cm)
-#align(center, text(18pt, weight: "bold")[NGUYEN XUAN TAI])
+#align(center, text(18pt, weight: "bold")[#cfg.author])
 
 #v(0.2cm)
 #align(center, text(13pt)[Title:])
 #v(0.2cm)
-#align(center, text(26pt, weight: "bold")[Fabrication and Characterization of Polydopamine-based Crossbar Devices])
+#align(center, text(26pt, weight: "bold")[#cfg.title])
 
 #v(2.0cm)
 #align(center)[
   #grid(
     columns: (auto, auto),
     gutter: 1em,
-    [*Supervisor(s):*], [Dr. NGUYEN VAN QUYEN \ AMSN Department, USTH],
+    [*Supervisor(s):*], [#cfg.supervisor],
   )
 ]
 
 #v(2cm)
-#align(center, text(13pt, weight: "bold")[Hanoi, July 2026])
+#align(center, text(13pt, weight: "bold")[Hanoi, #cfg.date])
 
 #set par(
   leading: 0.5em, // Exact 1.5 line spacing (line-height 150%) matching the HTML template
@@ -159,11 +176,11 @@
 
 To whom it may concern,
 
-I, *Dr. NGUYEN VAN QUYEN* (Supervisor), certify that the thesis / internship report of Mr. *NGUYEN XUAN TAI* is qualified to be presented in the Internship Jury 2025-2026.
+I, *#cfg.supervisor-name* (Supervisor), certify that the thesis / internship report of *#cfg.author* is qualified to be presented in the #cfg.jury.
 
 #v(1.0cm)
 #align(right)[
-  #h(-3.5cm) Hanoi, 9th July 2026 \
+  #h(-3.5cm) Hanoi, #cfg.cert-date \
   #v(0.2cm)
   *Supervisor's Signature*
 ]
@@ -185,11 +202,7 @@ I, *Dr. NGUYEN VAN QUYEN* (Supervisor), certify that the thesis / internship rep
 // ACKNOWLEDGEMENT
 = ACKNOWLEDGEMENT
 
-I would like to express my gratitude to all those who supported me throughout this internship. Foremost, I thank my supervisor, Dr. Nguyen Van Quyen, for his continuous guidance in constructing the experimental framework and supporting me during characterization work. His mentorship not only shaped this thesis but also evaluated and enhanced my research abilities throughout the internship.
-
-I am also grateful to Associate Professor Zoutie Xie at Guangdong Technion-Israel Institute of Technology (GTIIT) for providing the infrastructure and support for pulsed electrical characterization. Special thanks to Tran Thien Vu and Pham Duc Trung, masters of the AMSN Department, for their invaluable assistance and discussions during the experimental work. I also thank Tran Thi Kim Oanh, assistant of the AMSN Department, and the department's faculty for their support throughout my studies. I acknowledge my friends and my girlfriend, Dang Thao Nguyen, for their encouragement and patience.
-
-The use of AI tools during this thesis is detailed in Appendix C, including the specific models, workflows, and writing constraints applied. The author reviewed, validated, and takes full responsibility for all AI-assisted content. No AI-generated result was used without direct verification against experimental data or primary literature sources. The complete agent definitions, skill libraries, and analysis scripts are available at https://github.com/taixuann/thesis-ai-tools.
+Thank the people and institutions who supported your work: supervisor, collaborators, colleagues, funders. State any AI-tool use here if required.
 
 #v(1cm)
 #pagebreak()
@@ -201,25 +214,8 @@ The use of AI tools during this thesis is detailed in Appendix C, including the 
   #grid(
     columns: (100pt, 1fr),
     row-gutter: 1.2em,
-    [AFM], [Atomic Force Microscopy],
-    [CA], [Chronoamperometry],
-    [CV], [Cyclic Voltammetry],
-    [EIS], [Electrochemical Impedance Spectroscopy],
-    [GCE], [Glassy Carbon Electrode],
-    [HRS], [High Resistance State],
-    [ITO], [Indium Tin Oxide],
-    [LRS], [Low Resistance State],
-    [PCET], [Proton-Coupled Electron Transfer],
-    [PDA], [Polydopamine],
-    [PPF], [Paired-Pulse Facilitation],
-    [SCE], [Saturated Calomel Electrode],
-    [SERS], [Surface-Enhanced Raman Scattering],
-    [STP], [Short-Term Plasticity],
+    [ABC], [Full name of abbreviation],
     [USTH], [University of Science and Technology of Hanoi],
-    [UV-Vis], [Ultraviolet-Visible Spectroscopy],
-    [XPS], [X-ray Photoelectron Spectroscopy],
-    [BE], [Binding Energy],
-    [FWHM], [Full Width at Half Maximum],
   )
 ]
 #pagebreak()
@@ -236,10 +232,10 @@ The use of AI tools during this thesis is detailed in Appendix C, including the 
 
 // ABSTRACT
 = ABSTRACT
-Bio-inspired PDA volatile memristors with a Cu/C/PDA/ITO crossbar architecture were fabricated and characterized. Chronoamperometry at +0.25 V in acidic electrolyte was used to convert the PDA film to the proton-doped state. XPS deconvolution confirmed the chemical transition: the quinone carbonyl (C=O) fraction increased from 46.0% to 74.0%, and the imine (C=N-) fraction increased from 19.54% to 29.71%. SERS vibrational analysis showed an increase in the $I_D$/$I_G$ ratio from 0.31 to 0.71, indicating the formation of a more disordered, proton-doped polymer backbone. The devices were integrated into a $6 times 6$ crossbar array and exhibited volatile threshold switching at approximately 0.56 V with an $R_"HRS"$/$R_"LRS"$ ratio of $10^3$. Weibull analysis gave shape parameters $beta$ of 5.63, 5.54, and 4.36 across device-to-device, sample-to-sample, and batch-to-batch levels, confirming uniform switching. Pulsed endurance exceeded $10^6$ cycles, and transient active energy consumption was evaluated at 0.45 nJ at 1.25 V to 2.00 nJ at 2.75 V over the 250 ns rise edge. Intrinsic steady-state plateau conductance ranged from 0.72 to 6.98 $G_0$ (0.056–0.541 mS) with fast nanosecond relaxation (213–461 ns). Under 50-pulse stimulation (500 ns inter-pulse delay), the devices demonstrated pulse-train potentiation with a Synaptic Gain Index ($A_50 / A_1$) of 103.61% (+3.61% cumulative increase). The results suggest a switching mechanism mediated by protonic transport within the protonated PDA matrix.
+Summarise the context, method, key results and conclusion in one paragraph (about 200–300 words).
 
 #v(0.5cm)
-*Key words*: Polydopamine, Memristor, Volatile threshold switching, Protonic acid doping, Amorphous carbon barrier, Neuromorphic computing.
+*Key words*: #cfg.keywords.
 
 // ==========================================
 // 3. MAIN THESIS SECTIONS (ARABIC NUMERALS)
