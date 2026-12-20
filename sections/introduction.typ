@@ -12,9 +12,8 @@ Write the motivation and background here. Cite sources inline @example2024.
 == 3/ Our Approach and Contributions
 
 // Figure example. Reference it in text with @fig_example.
+// It appears in the List of Figures automatically.
 #figure(
-  rect(width: 70%, height: 4cm, stroke: 0.5pt)[#align(center + horizon)[Replace with `image("../figures/your-figure.pdf", width: 80%)`]],
-  kind: image,
-  supplement: [Figure],
-  caption: [Caption describing the figure.],
+  image("../figures/example-figure.pdf", width: 80%),
+  caption: [Example figure: replace the file in `figures/` and edit this caption.],
 ) <fig_example>

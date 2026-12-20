@@ -14,12 +14,13 @@
 - Heading, figure and three-line (APA) table styles preconfigured
 - Per-appendix figure numbering (A.1, B.1, ...)
 - IEEE-style bibliography from a BibTeX file
+- Table of contents, lists of figures and tables, cross-references and the bibliography update automatically on every compile
 
 ## Preview
 
-| Cover | Certification | Table of contents |
+| Cover | Table of contents | List of figures |
 |:-:|:-:|:-:|
-| <img src="preview/cover.png" width="250"> | <img src="preview/certification.png" width="250"> | <img src="preview/contents.png" width="250"> |
+| <img src="preview/cover.png" width="250"> | <img src="preview/contents.png" width="250"> | <img src="preview/list-of-figures.png" width="250"> |
 
 | Chapter with figure | Results with table | References |
 |:-:|:-:|:-:|

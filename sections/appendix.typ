@@ -12,3 +12,8 @@
 == Appendix A
 
 Supplementary material goes here.
+
+#figure(
+  image("../figures/example-figure.pdf", width: 80%),
+  caption: [Appendix figures are numbered A.1, A.2, ... and also appear in the List of Figures.],
+) <fig_appendix_example>

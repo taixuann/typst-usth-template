@@ -188,6 +188,8 @@ I, *#cfg.supervisor-name* (Supervisor), certify that the thesis / internship rep
 #pagebreak()
 
 // TABLE OF CONTENTS
+// Contents, list of tables and list of figures build themselves from the headings
+// and #figure captions: no manual editing needed.
 #show outline.entry.where(level: 1): it => {
   if it.element.func() == heading {
     set text(weight: "bold")
