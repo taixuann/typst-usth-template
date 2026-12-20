@@ -26,6 +26,20 @@
 |:-:|:-:|:-:|
 | <img src="preview/chapter.png" width="250"> | <img src="preview/results.png" width="250"> | <img src="preview/references.png" width="250"> |
 
+## Use AI wisely
+
+> [!IMPORTANT]
+> The author asks that you do not use AI to write your thesis for you.
+
+AI is part of how we work now, and it is a good copilot. It is not a substitute for your own writing. Ethics and critical thinking spark while you write: choosing the words, testing an argument, noticing what you do not yet understand. Hand that to a model and you lose the part that makes the work yours.
+
+Use AI for what it does well, so you have more time for the thinking only you can do:
+
+- **Do:** check formatting, fix Typst syntax and layout, proofread, check references and citation consistency, and explain a concept you are stuck on.
+- **Don't:** generate your introduction, results, discussion or conclusion, or paste in text you have not understood and rewritten yourself.
+
+Whatever you use, review it, verify it against your data and sources, and take full responsibility for it. If your department asks you to declare AI use, do it in the Acknowledgement.
+
 ## Getting started
 
 > [!NOTE]
